@@ -2,11 +2,11 @@
   "name": "mcp-server-gmail-docs",
   "version": "1.0.0",
   "description": "MCP Server for Gmail and Google Docs",
-  "main": "dist/index.js",
+  "main": "dist/src/index.js",
   "type": "module",
   "scripts": {
     "build": "node ./node_modules/typescript/bin/tsc",
-    "start": "node dist/index.js",
+    "start": "node dist/src/index.js",
     "dev": "node ./node_modules/tsx/dist/cli.mjs src/index.ts",
     "get-token": "node ./node_modules/tsx/dist/cli.mjs scripts/get-token.ts",
     "test-tools": "node ./node_modules/tsx/dist/cli.mjs scripts/test-tools.ts"
