@@ -1,0 +1,30 @@
+{
+  "name": "mcp-server-gmail-docs",
+  "version": "1.0.0",
+  "description": "MCP Server for Gmail and Google Docs",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "node ./node_modules/typescript/bin/tsc",
+    "start": "node dist/index.js",
+    "dev": "node ./node_modules/tsx/dist/cli.mjs src/index.ts",
+    "get-token": "node ./node_modules/tsx/dist/cli.mjs scripts/get-token.ts",
+    "test-tools": "node ./node_modules/tsx/dist/cli.mjs scripts/test-tools.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.0.0",
+    "express": "^5.2.1",
+    "googleapis": "^140.0.0",
+    "zod": "^3.0.0",
+    "zod-to-json-schema": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
